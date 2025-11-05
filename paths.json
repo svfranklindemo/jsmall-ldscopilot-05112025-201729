@@ -1,7 +1,19 @@
 {
-  "mappings": [
-    "/content/pbakliwal/eds-crosswalk-source/:/",
-    "/content/pbakliwal/eds-crosswalk-source/metadata.json:/metadata.json",
-    "/content/pbakliwal/eds-crosswalk-source/redirects.json:/redirects.json"
-  ]
+    "mappings": [
+      "/content/jsmall/690bb0d97b381aaf42a0b574/:/",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/configuration:/.helix/config.json",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/metadata:/metadata.json",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/configs:/configs.json",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/configs-stage:/configs-stage.json",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/configs-dev:/configs-dev.json",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/redirects:/redirects.json",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/placeholders:/placeholders.json",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/products/recommended-products:/products/recommended-products.json",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/enrichment/enrichment:/enrichment/enrichment.json",
+      "/content/jsmall/690bb0d97b381aaf42a0b574/images/products/:/images/products/"
+    ],
+    "includes": [
+      "/content/jsmall/690bb0d97b381aaf42a0b574",
+      "/content/dam/citisignal/images/products/"
+    ]
 }
